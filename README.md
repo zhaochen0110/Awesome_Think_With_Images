@@ -161,6 +161,7 @@ This collection is for researchers, developers, and enthusiasts eager to explore
 - [VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use](https://arxiv.org/pdf/2505.19255) ![https://img.shields.io/badge/abs-2025.09-red]
 - [Thinking with Images via Self-Calling Agent](https://arxiv.org/abs/2512.08511) ![https://img.shields.io/badge/abs-2025.12-red]
 - [MedEyes: Learning Dynamic Visual Focus for Medical Progressive Diagnosis](https://arxiv.org/abs/2511.22018) ![](https://img.shields.io/badge/abs-2025.11-red)
+- [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) ![](https://img.shields.io/badge/abs-2026.11-red)
   
 ---
 
@@ -268,6 +269,7 @@ This collection is for researchers, developers, and enthusiasts eager to explore
 - [GEMeX-ThinkVG: Towards Thinking with Visual Grounding in Medical VQA via Reinforcement Learning](https://arxiv.org/pdf/2506.17939) ![](https://img.shields.io/badge/abs-2025.06-red)
 - [ViC-Bench: Benchmarking Visual-Interleaved Chain-of-Thought Capability in MLLMs with Free-Style Intermediate State Representations](https://arxiv.org/abs/2505.14404)  ![](https://img.shields.io/badge/abs-2025.05-red)
 - [TIR-Bench: A Comprehensive Benchmark for Agentic Thinking-with-Images Reasoning](https://arxiv.org/abs/2511.01833)  ![](https://img.shields.io/badge/abs-2025.11-red)
+- [ViRA-Bench: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) ![](https://img.shields.io/badge/abs-2026.11-red)
 ---
 
 ## 🙏 Contributing & Citation
