@@ -179,6 +179,7 @@ This collection is for researchers, developers, and enthusiasts eager to explore
 - [MMFactory: A Universal Solution Search Engine for Vision-Language Tasks](https://arxiv.org/abs/2412.18072) ![](https://img.shields.io/badge/abs-2024.12-red)
 - [ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding](https://arxiv.org/abs/2501.05452) ![](https://img.shields.io/badge/abs-2025.01-red)
 - [Interactive Sketchpad: A Multimodal Tutoring System for Collaborative, Visual Problem-Solving](https://arxiv.org/abs/2503.16434) ![](https://img.shields.io/badge/abs-2025.03-red)
+- [Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines](https://arxiv.org/abs/2611.11344) ![](https://img.shields.io/badge/abs-2026.11-red) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/tmlr-group/Spatial-Harness)
 - [Agentic Vision with Dynamic Tooling](https://arxiv.org/abs/2507.07998) ![](https://img.shields.io/badge/abs-2025.07-red)
 
 ### ➤ SFT-Based Approaches
