@@ -241,6 +241,7 @@ This collection is for researchers, developers, and enthusiasts eager to explore
 - [FutureSightDrive: Thinking Visually with Spatio-Temporal CoT for Autonomous Driving](https://arxiv.org/abs/2505.17685)![](https://img.shields.io/badge/abs-2025.05-red)
 - [ControlThinker: Unveiling Latent Semantics for Controllable Image Generation through Visual Reasoning](https://arxiv.org/abs/2506.03596)![](https://img.shields.io/badge/abs-2025.06-red)
 - [Qwen-Image Technical Report](https://arxiv.org/abs/2508.02324) ![](https://img.shields.io/badge/abs-2025.08-red)
+- [Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model](https://arxiv.org/abs/2610.32177) ![](https://img.shields.io/badge/abs-2026.10-red)
 
 ---
 
